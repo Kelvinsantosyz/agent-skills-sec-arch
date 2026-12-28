@@ -2,6 +2,9 @@
 
 Pacote portátil de **Agent Skills** voltado a engenharia rigorosa: **auditoria integral de segurança em código** e **avaliação/registro de decisões arquiteturais (ADRs)** — com foco em evidências verificáveis, modo somente leitura por padrão e compatibilidade entre múltiplos agentes.
 
+> **Vitrine interativa (GitHub Pages):** [kelvinsantosyz.github.io/agent-skills-sec-arch](https://kelvinsantosyz.github.io/agent-skills-sec-arch/)  
+> Apresentação visual das duas skills, diagramas isométricos, prévia interativa dos scripts CLI, gerador de comando de instalação, matriz OWASP AST10 e tabela de evals.
+
 ## Skills incluídas
 
 | Skill | Responsabilidade | Artefato principal | Link |
@@ -109,7 +112,9 @@ python3 .agents/skills/arquitetura-decisoes/scripts/index_adrs.py --dir ./docs/a
 │           └── validate_adr.py
 ├── .agent/skills/      # symlinks -> ../../.agents/skills/*
 ├── .claude/skills/     # symlinks -> ../../.agents/skills/*
-└── .github/skills/     # symlinks -> ../../.agents/skills/*
+├── .github/skills/     # symlinks -> ../../.agents/skills/*
+├── index.html          # página de apresentação (GitHub Pages)
+└── site/               # estilos, conteúdo, diagramas SVG e lógica da página
 ```
 
 ## Avaliação e regressão
